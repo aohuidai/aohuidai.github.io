@@ -1,5 +1,5 @@
 export const SITE = {
-  website: "https://aohuidai.com",
+  website: "https://aohuidai.github.io",
   author: "Aohui Dai",
   profile: "https://github.com/aohuidai",
   avatar: "/avatar-daihuiao.png",
